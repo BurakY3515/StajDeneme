@@ -1,5 +1,5 @@
 // Union Tip ile statüleri sadece bu 3 değer ile sınırlıyoruz
-type CihazDurumu = "AKTIF" | "PASIF" | "ARIZALI";
+type CihazDurumu = "AKTIF" | "KAPALI" | "ARIZALI";
 
 // Sayaç (Meter) için Interface
 export interface Meter {
